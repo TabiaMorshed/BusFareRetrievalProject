@@ -1,0 +1,1818 @@
+Source,Destination,Distance (KM),Cost (Non-AC),Cost (AC)
+Route A-101: Kalshi (Mirpur-12) to Kanchpur Bridge,,,,
+Kalshi,Mirpur-12,2.2,10,90
+Kalshi,Mirpur-10,4.7,12,92
+Kalshi,Kazipara,6.1,15,95
+Kalshi,Sheorapara,6.8,17,97
+Kalshi,Farmgate,11.4,28,108
+Kalshi,Shahbag,13.7,34,114
+Kalshi,Polton,15.6,38,118
+Kalshi,Gulistan,16.6,41,121
+Kalshi,Tikatuli,17.8,44,124
+Kalshi,Sayedabad,18.9,46,126
+Kalshi,Jatrabari,19.9,49,129
+Kalshi,Signboard,24.8,61,141
+Kalshi,Kanchpur Bridge,28.8,71,151
+Mirpur-12,Mirpur-10,2.5,10,90
+Mirpur-12,Kazipara,3.9,10,90
+Mirpur-12,Sheorapara,4.6,11,91
+Mirpur-12,Farmgate,9.2,23,103
+Mirpur-12,Shahbag,11.5,28,108
+Mirpur-12,Polton,13.4,33,113
+Mirpur-12,Gulistan,14.4,35,115
+Mirpur-12,Tikatuli,15.6,38,118
+Mirpur-12,Sayedabad,16.7,41,121
+Mirpur-12,Jatrabari,17.7,43,123
+Mirpur-12,Signboard,22.6,55,135
+Mirpur-12,Kanchpur Bridge,26.6,65,145
+Mirpur-10,Kazipara,1.4,10,90
+Mirpur-10,Sheorapara,2.1,10,90
+Mirpur-10,Farmgate,6.7,16,96
+Mirpur-10,Shahbag,9,22,102
+Mirpur-10,Polton,10.9,27,107
+Mirpur-10,Gulistan,11.9,29,109
+Mirpur-10,Tikatuli,13.1,32,112
+Mirpur-10,Sayedabad,14.2,35,115
+Mirpur-10,Jatrabari,15.2,37,117
+Mirpur-10,Signboard,20.1,49,129
+Mirpur-10,Kanchpur Bridge,24.1,59,139
+Kazipara,Sheorapara,0.7,10,90
+Kazipara,Farmgate,5.3,13,93
+Kazipara,Shahbag,7.6,19,99
+Kazipara,Polton,9.5,23,103
+Kazipara,Gulistan,10.5,26,106
+Kazipara,Tikatuli,11.7,29,109
+Kazipara,Sayedabad,12.8,31,111
+Kazipara,Jatrabari,13.8,34,114
+Kazipara,Signboard,18.7,46,126
+Kazipara,Kanchpur Bridge,22.7,56,136
+Sheorapara,Farmgate,4.6,11,91
+Sheorapara,Shahbag,6.9,17,97
+Sheorapara,Polton,8.8,22,102
+Sheorapara,Gulistan,9.8,24,104
+Sheorapara,Tikatuli,11,27,107
+Sheorapara,Sayedabad,12.1,30,110
+Sheorapara,Jatrabari,13.1,32,112
+Sheorapara,Signboard,18,44,124
+Sheorapara,Kanchpur Bridge,22,54,134
+Farmgate,Shahbag,2.3,10,90
+Farmgate,Polton,4.2,10,90
+Farmgate,Gulistan,5.2,13,93
+Farmgate,Tikatuli,6.4,16,96
+Farmgate,Sayedabad,7.5,18,98
+Farmgate,Jatrabari,8.5,21,101
+Farmgate,Signboard,13.4,33,113
+Farmgate,Kanchpur Bridge,17.4,43,123
+Shahbag,Polton,1.9,10,90
+Shahbag,Gulistan,2.9,10,90
+Shahbag,Tikatuli,4.1,10,90
+Shahbag,Sayedabad,5.2,13,93
+Shahbag,Jatrabari,6.2,15,95
+Shahbag,Signboard,11.1,27,107
+Shahbag,Kanchpur Bridge,15.1,37,117
+Polton,Gulistan,1,10,90
+Polton,Tikatuli,2.2,10,90
+Polton,Sayedabad,3.3,10,90
+Polton,Jatrabari,4.3,11,91
+Polton,Signboard,9.2,23,103
+Polton,Kanchpur Bridge,13.2,32,112
+Gulistan,Tikatuli,1.2,10,90
+Gulistan,Sayedabad,2.3,10,90
+Gulistan,Jatrabari,3.3,10,90
+Gulistan,Signboard,8.2,20,100
+Gulistan,Kanchpur Bridge,12.2,30,110
+Tikatuli,Sayedabad,1.1,10,90
+Tikatuli,Jatrabari,2.1,10,90
+Tikatuli,Signboard,7,17,97
+Tikatuli,Kanchpur Bridge,11,27,107
+Sayedabad,Jatrabari,1,10,90
+Sayedabad,Signboard,5.9,14,94
+Sayedabad,Kanchpur Bridge,9.9,24,104
+Jatrabari,Signboard,4.9,12,92
+Jatrabari,Kanchpur Bridge,8.9,22,102
+Signboard,Kanchpur Bridge,4,10,90
+,,,,
+Route A-102: Pallabi to Sadarghat,,,,
+,,,,
+Pallabi,Mirpur-11 1/2,0.8,10,90
+Pallabi,Baikali Hotel,0.7,10,90
+Pallabi,Mirpur-11,1.4,10,90
+Pallabi,Mirpur-10,2.3,10,90
+Pallabi,Kazipara,3.7,10,90
+Pallabi,Farmgate,9,22,102
+Pallabi,Pressclub,13.2,32,112
+Pallabi,T&T,14.7,36,116
+Pallabi,Roysaheb Bazar,15.7,38,118
+Pallabi,Victoria Park,16.9,41,121
+Mirpur-11 1/2,Baikali Hotel,0.1,10,90
+Mirpur-11 1/2,Mirpur-11,0.6,10,90
+Mirpur-11 1/2,Mirpur-10,1.5,10,90
+Mirpur-11 1/2,Kazipara,2.9,10,90
+Mirpur-11 1/2,Farmgate,8.2,21,101
+Mirpur-11 1/2,Pressclub,12.4,31,111
+Mirpur-11 1/2,T&T,13.9,35,115
+Mirpur-11 1/2,Roysaheb Bazar,14.9,37,117
+Mirpur-11 1/2,Victoria Park,16.1,40,120
+Baikali Hotel,Mirpur-11,0.7,10,90
+Baikali Hotel,Mirpur-10,1.6,10,90
+Baikali Hotel,Kazipara,3,10,90
+Baikali Hotel,Farmgate,8.3,20,100
+Baikali Hotel,Pressclub,12.5,31,111
+Baikali Hotel,T&T,14,34,114
+Baikali Hotel,Roysaheb Bazar,15,37,117
+Baikali Hotel,Victoria Park,16.2,40,120
+Mirpur-11,Mirpur-10,0.9,10,90
+Mirpur-11,Kazipara,2.3,10,90
+Mirpur-11,Farmgate,7.6,19,99
+Mirpur-11,Pressclub,11.8,29,109
+Mirpur-11,T&T,13.3,33,113
+Mirpur-11,Roysaheb Bazar,14.3,35,115
+Mirpur-11,Victoria Park,15.5,38,118
+Mirpur-10,Kazipara,1.4,10,90
+Mirpur-10,Farmgate,6.7,16,96
+Mirpur-10,Pressclub,10.9,27,107
+Mirpur-10,T&T,12.4,30,110
+Mirpur-10,Roysaheb Bazar,13.4,33,113
+Mirpur-10,Victoria Park,14.6,36,116
+Kazipara,Farmgate,5.3,13,93
+Kazipara,Pressclub,9.5,23,103
+Kazipara,T&T,11,27,107
+Kazipara,Roysaheb Bazar,12,29,109
+Kazipara,Victoria Park,13.2,32,112
+Farmgate,Pressclub,4.2,10,90
+Farmgate,T&T,5.7,14,94
+Farmgate,Roysaheb Bazar,6.7,16,96
+Farmgate,Victoria Park,7.9,19,99
+Pressclub,T&T,1.5,10,90
+Pressclub,Roysaheb Bazar,2.5,10,90
+Pressclub,Victoria Park,3.7,10,90
+T&T,Roysaheb Bazar,1,10,90
+T&T,Victoria Park,2.2,10,90
+Roysaheb Bazar,Victoria Park,1.2,10,90
+,,,,
+Route A-105: Pallabi (Duaripara) to Dhakeshwari,,,,
+,,,,
+Duaripara,Mirpur-12,0.9,10,90
+Duaripara,Mirpur Saree 11,1.3,10,90
+Duaripara,Baikali Hotel,1.8,10,90
+Duaripara,Mirpur-11,2.3,10,90
+Duaripara,Mirpur-10,3.2,10,90
+Duaripara,Kazipara,4.6,11,91
+Duaripara,Sheorapara,5.3,13,93
+Duaripara,Agargaon,7,17,97
+Duaripara,Dhanmondi,10.6,26,106
+Duaripara,Shukrabad,11.1,27,107
+Duaripara,Dhakeshwari Temple,15.1,37,117
+Mirpur-12,Mirpur Saree 11,0.4,10,90
+Mirpur-12,Baikali Hotel,0.9,10,90
+Mirpur-12,Mirpur-11,1.4,10,90
+Mirpur-12,Mirpur-10,2.3,10,90
+Mirpur-12,Kazipara,3.7,10,90
+Mirpur-12,Sheorapara,4.4,11,91
+Mirpur-12,Agargaon,6.1,15,95
+Mirpur-12,Dhanmondi,9.7,24,104
+Mirpur-12,Shukrabad,10.2,25,105
+Mirpur-12,Dhakeshwari Temple,14.2,35,115
+Mirpur Saree 11,Baikali Hotel,0.5,10,90
+Mirpur Saree 11,Mirpur-11,1,10,90
+Mirpur Saree 11,Mirpur-10,1.9,10,90
+Mirpur Saree 11,Kazipara,3.3,10,90
+Mirpur Saree 11,Sheorapara,4,10,90
+Mirpur Saree 11,Agargaon,5.7,14,94
+Mirpur Saree 11,Dhanmondi,9.3,23,103
+Mirpur Saree 11,Shukrabad,9.8,24,104
+Mirpur Saree 11,Dhakeshwari Temple,13.8,34,114
+Baikali Hotel,Mirpur-11,0.5,10,90
+Baikali Hotel,Mirpur-10,1.4,10,90
+Baikali Hotel,Kazipara,2.8,10,90
+Baikali Hotel,Sheorapara,3.5,10,90
+Baikali Hotel,Agargaon,5.2,13,93
+Baikali Hotel,Dhanmondi,8.8,22,102
+Baikali Hotel,Shukrabad,9.3,23,103
+Baikali Hotel,Dhakeshwari Temple,13.3,33,113
+Mirpur-11,Mirpur-10,0.9,10,90
+Mirpur-11,Kazipara,2.3,10,90
+Mirpur-11,Sheorapara,3,10,90
+Mirpur-11,Agargaon,4.7,12,92
+Mirpur-11,Dhanmondi,8.3,20,100
+Mirpur-11,Shukrabad,8.8,22,102
+Mirpur-11,Dhakeshwari Temple,12.8,31,111
+Mirpur-10,Kazipara,1.4,10,90
+Mirpur-10,Sheorapara,2.1,10,90
+Mirpur-10,Agargaon,3.8,10,90
+Mirpur-10,Dhanmondi,7.4,18,98
+Mirpur-10,Shukrabad,7.9,19,99
+Mirpur-10,Dhakeshwari Temple,11.9,29,109
+Kazipara,Sheorapara,0.7,10,90
+Kazipara,Agargaon,2.4,10,90
+Kazipara,Dhanmondi,6,15,95
+Kazipara,Shukrabad,6.5,16,96
+Kazipara,Dhakeshwari Temple,10.5,26,106
+Sheorapara,Agargaon,1.7,10,90
+Sheorapara,Dhanmondi,5.3,13,93
+Sheorapara,Shukrabad,5.8,14,94
+Sheorapara,Dhakeshwari Temple,9.8,24,104
+Agargaon,Dhanmondi,3.6,10,90
+Agargaon,Shukrabad,4.1,10,90
+Agargaon,Dhakeshwari Temple,8.1,20,100
+Dhanmondi,Shukrabad,0.5,10,90
+Dhanmondi,Dhakeshwari Temple,4.5,11,91
+Shukrabad,Dhakeshwari Temple,4,10,90
+,,,,
+Route A-110: Duaripara to Dhakeshwari,,,,
+,,,,
+Duaripara,Proshika,2,10,90
+Duaripara,Mirpur Thana,2.4,10,90
+Duaripara,Mirpur-1,3.7,10,90
+Duaripara,Ansarcamp,4.6,11,91
+Duaripara,Technical,5.5,13,93
+Duaripara,Asadgate,9.1,22,102
+Duaripara,Sciencelab,11.8,29,109
+Duaripara,Buet,14.9,37,117
+Duaripara,Gulistan,16.7,41,121
+Proshika,Mirpur Thana,0.4,10,90
+Proshika,Mirpur-1,1.7,10,90
+Proshika,Ansarcamp,2.6,10,90
+Proshika,Technical,3.5,10,90
+Proshika,Asadgate,7.1,17,97
+Proshika,Sciencelab,9.8,24,104
+Proshika,Buet,12.9,32,112
+Proshika,Gulistan,14.7,36,116
+Mirpur Thana,Mirpur-1,1.3,10,90
+Mirpur Thana,Ansarcamp,2.2,10,90
+Mirpur Thana,Technical,3.1,10,90
+Mirpur Thana,Asadgate,6.7,16,96
+Mirpur Thana,Sciencelab,9.4,23,103
+Mirpur Thana,Buet,12.5,31,111
+Mirpur Thana,Gulistan,14.3,35,115
+Mirpur-1,Ansarcamp,0.9,10,90
+Mirpur-1,Technical,1.8,10,90
+Mirpur-1,Asadgate,5.4,13,93
+Mirpur-1,Sciencelab,8.1,20,100
+Mirpur-1,Buet,11.2,27,107
+Mirpur-1,Gulistan,13,32,112
+Ansarcamp,Technical,0.9,10,90
+Ansarcamp,Asadgate,4.5,11,91
+Ansarcamp,Sciencelab,7.2,18,98
+Ansarcamp,Buet,10.3,25,105
+Ansarcamp,Gulistan,12.1,30,110
+Technical,Asadgate,3.6,10,90
+Technical,Sciencelab,6.3,15,95
+Technical,Buet,9.4,23,103
+Technical,Gulistan,11.2,27,107
+Asadgate,Sciencelab,2.7,10,90
+Asadgate,Buet,5.8,14,94
+Asadgate,Gulistan,7.6,19,99
+Sciencelab,Buet,3.1,10,90
+Sciencelab,Gulistan,4.9,12,92
+Buet,Gulistan,1.8,10,90
+,,,,
+Route A-111: Pallabi (Ceramic) to Dilkusha (Sonali Bank),,,,
+,,,,
+Pallabi (Ceramic),Mirpur-11½,0.7,10,90
+Pallabi (Ceramic),Baikali Hotel,1.1,10,90
+Pallabi (Ceramic),Mirpur-11,1.5,10,90
+Pallabi (Ceramic),Mirpur-10,2.6,10,90
+Pallabi (Ceramic),Kazipara,3.7,10,90
+Pallabi (Ceramic),Farmgate,9,22,102
+Pallabi (Ceramic),Polton,13.5,33,113
+Pallabi (Ceramic),Stadium,13.8,34,114
+Pallabi (Ceramic),Notre Dame College,17,42,122
+Mirpur-11½,Baikali Hotel,0.4,10,90
+Mirpur-11½,Mirpur-11,0.8,10,90
+Mirpur-11½,Mirpur-10,1.9,10,90
+Mirpur-11½,Kazipara,3,10,90
+Mirpur-11½,Farmgate,8.3,20,100
+Mirpur-11½,Polton,12.8,31,111
+Mirpur-11½,Stadium,13.1,32,112
+Mirpur-11½,Notre Dame College,16.3,40,120
+Baikali Hotel,Mirpur-11,0.4,10,90
+Baikali Hotel,Mirpur-10,1.5,10,90
+Baikali Hotel,Kazipara,2.6,10,90
+Baikali Hotel,Farmgate,7.9,19,99
+Baikali Hotel,Polton,12.4,30,110
+Baikali Hotel,Stadium,12.7,31,111
+Baikali Hotel,Notre Dame College,15.9,39,119
+Mirpur-11,Mirpur-10,1.1,10,90
+Mirpur-11,Kazipara,2.2,10,90
+Mirpur-11,Farmgate,7.5,18,98
+Mirpur-11,Polton,12,29,109
+Mirpur-11,Stadium,12.3,30,110
+Mirpur-11,Notre Dame College,15.5,38,118
+Mirpur-10,Kazipara,1.1,10,90
+Mirpur-10,Farmgate,6.4,16,96
+Mirpur-10,Polton,10.9,27,107
+Mirpur-10,Stadium,11.2,27,107
+Mirpur-10,Notre Dame College,14.4,35,115
+Kazipara,Farmgate,5.3,13,93
+Kazipara,Polton,9.8,24,104
+Kazipara,Stadium,10.1,25,105
+Kazipara,Notre Dame College,13.3,33,113
+Farmgate,Polton,4.5,11,91
+Farmgate,Stadium,4.8,12,92
+Farmgate,Notre Dame College,8,20,100
+Polton,Stadium,0.3,10,90
+Polton,Notre Dame College,3.5,10,90
+Stadium,Notre Dame College,3.2,10,90
+,,,,
+Route A-114: Mirpur (Chiriyakhana) to Sayedabad,,,,
+,,,,
+Chiriyakhana,Mirpur-1,1.8,10,90
+Chiriyakhana,Ansarcamp,2.7,10,90
+Chiriyakhana,Darussalam,3.8,10,90
+Chiriyakhana,Kalyanpur,5,12,92
+Chiriyakhana,Shyamoli,5.4,13,93
+Chiriyakhana,Collegegate,6.3,15,95
+Chiriyakhana,Asadgate,7.2,18,98
+Chiriyakhana,Farmgate,9,22,102
+Chiriyakhana,Kawranbazar,10,25,105
+Chiriyakhana,Shahbag,11.4,28,108
+Chiriyakhana,Pressclub,13.1,32,112
+Chiriyakhana,Stadium,14.1,35,115
+Chiriyakhana,Ittefaq,17.2,42,122
+Chiriyakhana,Sayedabad,18.3,45,125
+Mirpur-1,Ansarcamp,0.9,10,90
+Mirpur-1,Darussalam,2,10,90
+Mirpur-1,Kalyanpur,3.2,10,90
+Mirpur-1,Shyamoli,3.6,10,90
+Mirpur-1,Collegegate,4.5,11,91
+Mirpur-1,Asadgate,5.4,13,93
+Mirpur-1,Farmgate,7.2,18,98
+Mirpur-1,Kawranbazar,8.2,20,100
+Mirpur-1,Shahbag,9.6,24,104
+Mirpur-1,Pressclub,11.3,28,108
+Mirpur-1,Stadium,12.3,30,110
+Mirpur-1,Ittefaq,15.4,38,118
+Mirpur-1,Sayedabad,16.5,40,120
+Ansarcamp,Darussalam,1.1,10,90
+Ansarcamp,Kalyanpur,2.3,10,90
+Ansarcamp,Shyamoli,2.7,10,90
+Ansarcamp,Collegegate,3.6,10,90
+Ansarcamp,Asadgate,4.5,11,91
+Ansarcamp,Farmgate,6.3,15,95
+Ansarcamp,Kawranbazar,7.3,15,95
+Ansarcamp,Shahbag,8.7,21,101
+Ansarcamp,Pressclub,10.4,23,103
+Ansarcamp,Stadium,11.4,28,108
+Ansarcamp,Ittefaq,14.5,36,116
+Ansarcamp,Sayedabad,15.6,38,118
+Darussalam,Kalyanpur,1.2,10,90
+Darussalam,Shyamoli,1.6,10,90
+Darussalam,Collegegate,2.5,10,90
+Darussalam,Asadgate,3.4,10,90
+Darussalam,Farmgate,5.2,13,93
+Darussalam,Kawranbazar,6.2,18,98
+Darussalam,Shahbag,7.6,19,99
+Darussalam,Pressclub,9.3,25,105
+Darussalam,Stadium,10.3,25,105
+Darussalam,Ittefaq,13.4,33,113
+Darussalam,Sayedabad,14.5,36,116
+Kalyanpur,Shyamoli,0.4,10,90
+Kalyanpur,Collegegate,1.3,10,90
+Kalyanpur,Asadgate,2.2,10,90
+Kalyanpur,Farmgate,4,10,90
+Kalyanpur,Kawranbazar,5,12,92
+Kalyanpur,Shahbag,6.4,16,96
+Kalyanpur,Pressclub,8.1,20,100
+Kalyanpur,Stadium,9.1,22,102
+Kalyanpur,Ittefaq,12.2,30,110
+Kalyanpur,Sayedabad,13.3,33,113
+Shyamoli,Collegegate,0.9,10,90
+Shyamoli,Asadgate,1.8,10,90
+Shyamoli,Farmgate,3.6,10,90
+Shyamoli,Kawranbazar,4.6,11,91
+Shyamoli,Shahbag,6,15,95
+Shyamoli,Pressclub,7.7,19,99
+Shyamoli,Stadium,8.7,21,101
+Shyamoli,Ittefaq,11.8,29,109
+Shyamoli,Sayedabad,12.9,32,112
+Collegegate,Asadgate,0.9,10,90
+Collegegate,Farmgate,2.7,10,90
+Collegegate,Kawranbazar,3.7,10,90
+Collegegate,Shahbag,5.1,12,92
+Collegegate,Pressclub,6.8,17,97
+Collegegate,Stadium,7.8,19,99
+Collegegate,Ittefaq,10.9,27,107
+Collegegate,Sayedabad,12,29,109
+Asadgate,Farmgate,1.8,10,90
+Asadgate,Kawranbazar,2.8,10,90
+Asadgate,Shahbag,4.2,10,90
+Asadgate,Pressclub,5.9,14,94
+Asadgate,Stadium,6.9,17,97
+Asadgate,Ittefaq,10,25,105
+Asadgate,Sayedabad,11.1,27,107
+Farmgate,Kawranbazar,1,10,90
+Farmgate,Shahbag,2.4,10,90
+Farmgate,Pressclub,4.1,10,90
+Farmgate,Stadium,5.1,12,92
+Farmgate,Ittefaq,8.2,20,100
+Farmgate,Sayedabad,9.3,23,103
+Kawranbazar,Shahbag,1.4,10,90
+Kawranbazar,Pressclub,3.1,10,90
+Kawranbazar,Stadium,4.1,10,90
+Kawranbazar,Ittefaq,7.2,18,98
+Kawranbazar,Sayedabad,8.3,20,100
+Shahbag,Pressclub,1.7,10,90
+Shahbag,Stadium,2.7,10,90
+Shahbag,Ittefaq,5.8,14,94
+Shahbag,Sayedabad,6.9,17,97
+Pressclub,Stadium,1,10,90
+Pressclub,Ittefaq,4.1,14,94
+Pressclub,Sayedabad,5.2,17,97
+Stadium,Ittefaq,3.1,10,90
+Stadium,Sayedabad,4.2,13,93
+Ittefaq,Sayedabad,1.1,10,90
+,,,,
+Route A-115: Mirpur-1 (Boishakhi Super Market) to Jatrabari,,,,
+,,,,
+Mirpur-1,Ansarcamp,1,10,90
+Mirpur-1,Technical,2.2,10,90
+Mirpur-1,Kalyanpur,3.2,10,90
+Mirpur-1,Shyamoli,3.9,10,90
+Mirpur-1,Collegegate,4.6,11,91
+Mirpur-1,Shukrabad,6.8,17,97
+Mirpur-1,Kollabagan,7.4,18,98
+Mirpur-1,Sciencelab,8.4,21,101
+Mirpur-1,Katabon,9.3,23,103
+Mirpur-1,Shahbag,9.7,24,104
+Mirpur-1,Pressclub,11.5,28,108
+Mirpur-1,Gulistan Mor,12.5,31,111
+Mirpur-1,Bangladesh Bank,13.8,34,114
+Mirpur-1,Jatrabari,17.6,43,123
+Ansarcamp,Technical,1.2,10,90
+Ansarcamp,Kalyanpur,2.2,10,90
+Ansarcamp,Shyamoli,2.9,10,90
+Ansarcamp,Collegegate,3.6,10,90
+Ansarcamp,Shukrabad,5.8,14,94
+Ansarcamp,Kollabagan,6.4,16,96
+Ansarcamp,Sciencelab,7.4,18,98
+Ansarcamp,Katabon,8.3,20,100
+Ansarcamp,Shahbag,8.7,21,101
+Ansarcamp,Pressclub,10.5,26,106
+Ansarcamp,Gulistan Mor,11.5,28,108
+Ansarcamp,Bangladesh Bank,12.8,31,111
+Ansarcamp,Jatrabari,16.6,41,121
+Technical,Kalyanpur,1,10,90
+Technical,Shyamoli,1.7,10,90
+Technical,Collegegate,2.4,10,90
+Technical,Shukrabad,4.6,11,91
+Technical,Kollabagan,5.2,13,93
+Technical,Sciencelab,6.2,15,95
+Technical,Katabon,7.1,17,97
+Technical,Shahbag,7.5,18,98
+Technical,Pressclub,9.3,23,103
+Technical,Gulistan Mor,10.3,25,105
+Technical,Bangladesh Bank,11.6,28,108
+Technical,Jatrabari,15.4,38,118
+Kalyanpur,Shyamoli,0.7,10,90
+Kalyanpur,Collegegate,1.4,10,90
+Kalyanpur,Shukrabad,3.6,10,90
+Kalyanpur,Kollabagan,4.2,10,90
+Kalyanpur,Sciencelab,5.2,13,93
+Kalyanpur,Katabon,6.1,15,95
+Kalyanpur,Shahbag,6.5,16,96
+Kalyanpur,Pressclub,8.3,20,100
+Kalyanpur,Gulistan Mor,9.3,23,103
+Kalyanpur,Bangladesh Bank,10.6,26,106
+Kalyanpur,Jatrabari,14.4,35,115
+Shyamoli,Collegegate,0.7,10,90
+Shyamoli,Shukrabad,2.9,10,90
+Shyamoli,Kollabagan,3.5,10,90
+Shyamoli,Sciencelab,4.5,11,91
+Shyamoli,Katabon,5.4,13,93
+Shyamoli,Shahbag,5.8,14,94
+Shyamoli,Pressclub,7.6,19,99
+Shyamoli,Gulistan Mor,8.6,21,101
+Shyamoli,Bangladesh Bank,9.9,24,104
+Shyamoli,Jatrabari,13.7,34,114
+Collegegate,Shukrabad,2.2,10,90
+Collegegate,Kollabagan,2.8,10,90
+Collegegate,Sciencelab,3.8,10,90
+Collegegate,Katabon,4.7,10,90
+Collegegate,Shahbag,5.1,10,90
+Collegegate,Pressclub,6.9,12,92
+Collegegate,Gulistan Mor,7.9,14,94
+Collegegate,Bangladesh Bank,9.2,17,97
+Collegegate,Jatrabari,13,32,112
+Shukrabad,Kollabagan,0.6,10,90
+Shukrabad,Sciencelab,1.6,10,90
+Shukrabad,Katabon,2.5,10,90
+Shukrabad,Shahbag,2.9,10,90
+Shukrabad,Pressclub,4.7,12,92
+Shukrabad,Gulistan Mor,5.7,10,90
+Shukrabad,Bangladesh Bank,7,13,93
+Shukrabad,Jatrabari,10.8,26,106
+Kollabagan,Sciencelab,1,10,90
+Kollabagan,Katabon,1.9,10,90
+Kollabagan,Shahbag,2.3,10,90
+Kollabagan,Pressclub,4.1,10,90
+Kollabagan,Gulistan Mor,5.1,12,92
+Kollabagan,Bangladesh Bank,6.4,16,96
+Kollabagan,Jatrabari,10.2,25,105
+Sciencelab,Katabon,0.9,10,90
+Sciencelab,Shahbag,1.3,10,90
+Sciencelab,Pressclub,3.1,10,90
+Sciencelab,Gulistan Mor,4.1,10,90
+Sciencelab,Bangladesh Bank,5.4,13,93
+Sciencelab,Jatrabari,9.2,23,103
+Katabon,Shahbag,0.4,10,90
+Katabon,Pressclub,2.2,10,90
+Katabon,Gulistan Mor,3.2,10,90
+Katabon,Bangladesh Bank,4.5,10,90
+Katabon,Jatrabari,8.3,20,100
+Shahbag,Pressclub,1.8,10,90
+Shahbag,Gulistan Mor,2.8,10,90
+Shahbag,Bangladesh Bank,4.1,10,90
+Shahbag,Jatrabari,7.9,19,99
+Pressclub,Gulistan Mor,1,10,90
+Pressclub,Bangladesh Bank,2.3,10,90
+Pressclub,Jatrabari,6.1,15,95
+Gulistan Mor,Bangladesh Bank,1.3,10,90
+Gulistan Mor,Jatrabari,5.1,12,92
+Bangladesh Bank,Jatrabari,3.8,10,90
+,,,,
+Route A-122: Mirpur-12 (ECB Chattar) to Azimpur,,,,
+,,,,
+Mirpur-12,ECB Mor,4.8,11,91
+Mirpur-12,Mirpur-10,8.9,22,102
+Mirpur-12,Kazipara,10.3,25,105
+Mirpur-12,Sheorapara,11,27,107
+Mirpur-12,Agargaon,12.7,31,111
+Mirpur-12,Shishumela,14,34,114
+Mirpur-12,Collegegate,14.5,36,116
+Mirpur-12,Manikmia Avenue,15.9,39,119
+Mirpur-12,Azimpur,22,54,134
+ECB Mor,Mirpur-10,4.1,11,91
+ECB Mor,Kazipara,5.5,14,94
+ECB Mor,Sheorapara,6.2,16,96
+ECB Mor,Agargaon,7.9,20,100
+ECB Mor,Shishumela,9.2,24,104
+ECB Mor,Collegegate,9.7,25,105
+ECB Mor,Manikmia Avenue,11.1,28,108
+ECB Mor,Azimpur,17.2,43,123
+Mirpur-10,Kazipara,1.4,10,90
+Mirpur-10,Sheorapara,2.1,10,90
+Mirpur-10,Agargaon,3.8,10,90
+Mirpur-10,Shishumela,5.1,12,92
+Mirpur-10,Collegegate,5.6,14,94
+Mirpur-10,Manikmia Avenue,7,17,97
+Mirpur-10,Azimpur,13.1,32,112
+Kazipara,Sheorapara,0.7,10,90
+Kazipara,Agargaon,2.4,10,90
+Kazipara,Shishumela,3.7,10,90
+Kazipara,Collegegate,4.2,10,90
+Kazipara,Manikmia Avenue,5.6,14,94
+Kazipara,Azimpur,11.7,29,109
+Sheorapara,Agargaon,1.7,10,90
+Sheorapara,Shishumela,3,10,90
+Sheorapara,Collegegate,3.5,10,90
+Sheorapara,Manikmia Avenue,4.9,12,92
+Sheorapara,Azimpur,11,27,107
+Agargaon,Shishumela,1.3,10,90
+Agargaon,Collegegate,1.8,10,90
+Agargaon,Manikmia Avenue,3.2,10,90
+Agargaon,Azimpur,9.3,23,103
+Shishumela,Collegegate,0.5,10,90
+Shishumela,Manikmia Avenue,1.9,10,90
+Shishumela,Azimpur,8,20,100
+Collegegate,Manikmia Avenue,1.4,10,90
+Collegegate,Azimpur,7.5,18,98
+Manikmia Avenue,Azimpur,6.1,15,95
+,,,,
+Route A-127: Mirpur Mazar Road to Azimpur,,,,
+,,,,
+Mirpur Mazar Road,Mirpur-1,1,10,90
+Mirpur Mazar Road,Shyamoli,4.6,11,91
+Mirpur Mazar Road,Asadgate,6.6,16,96
+Mirpur Mazar Road,Russel Square,8.6,21,101
+Mirpur Mazar Road,Kollabagan,9,22,102
+Mirpur Mazar Road,Sciencelab,10,25,105
+Mirpur Mazar Road,Newmarket,10.6,26,106
+Mirpur Mazar Road,Nilkhet,10.8,26,106
+Mirpur Mazar Road,Azimpur,12,29,109
+Mirpur-1,Shyamoli,3.6,10,90
+Mirpur-1,Asadgate,5.6,14,94
+Mirpur-1,Russel Square,7.6,19,99
+Mirpur-1,Kollabagan,8,20,100
+Mirpur-1,Sciencelab,9,22,102
+Mirpur-1,Newmarket,9.6,24,104
+Mirpur-1,Nilkhet,9.8,24,104
+Mirpur-1,Azimpur,11,27,107
+Shyamoli,Asadgate,2,10,90
+Shyamoli,Russel Square,4,10,90
+Shyamoli,Kollabagan,4.4,11,91
+Shyamoli,Sciencelab,5.4,13,93
+Shyamoli,Newmarket,6,15,95
+Shyamoli,Nilkhet,6.2,15,95
+Shyamoli,Azimpur,7.4,18,98
+Asadgate,Russel Square,2,10,90
+Asadgate,Kollabagan,2.4,10,90
+Asadgate,Sciencelab,3.4,10,90
+Asadgate,Newmarket,4,10,90
+Asadgate,Nilkhet,4.2,10,90
+Asadgate,Azimpur,5.4,13,93
+Russel Square,Kollabagan,0.4,10,90
+Russel Square,Sciencelab,1.4,10,90
+Russel Square,Newmarket,2,10,90
+Russel Square,Nilkhet,2.2,10,90
+Russel Square,Azimpur,3.4,10,90
+Kollabagan,Sciencelab,1,10,90
+Kollabagan,Newmarket,1.6,10,90
+Kollabagan,Nilkhet,1.8,10,90
+Kollabagan,Azimpur,3,10,90
+Sciencelab,Newmarket,0.6,10,90
+Sciencelab,Nilkhet,0.8,10,90
+Sciencelab,Azimpur,2,10,90
+Newmarket,Nilkhet,0.2,10,90
+Newmarket,Azimpur,1.4,10,90
+Nilkhet,Azimpur,1.2,10,90
+,,,,
+Route A-129: Mirpur-14 to Khilgaon Taltala,,,,
+,,,,
+Mirpur-14,Mirpur-10,2.1,10,90
+Mirpur-14,Mirpur-1,3.6,10,90
+Mirpur-14,Bangla College,5.3,13,93
+Mirpur-14,Shyamoli,7.4,18,98
+Mirpur-14,Asadgate,8.9,22,102
+Mirpur-14,Shukrabad,9.4,23,103
+Mirpur-14,Kollabagan,10.1,25,105
+Mirpur-14,Sciencelab,11.9,29,109
+Mirpur-14,Shahbag,13.1,32,112
+Mirpur-14,Pressclub,14.7,36,116
+Mirpur-14,Shapla Chottor,17.1,42,122
+Mirpur-14,Komlapur,18.1,44,124
+Mirpur-14,Basabo,20.9,51,131
+Mirpur-14,Khilgaon Railgate,23.3,57,137
+Mirpur-14,Khilgaon Taltala,25.7,63,143
+Mirpur-10,Mirpur-1,1.5,10,90
+Mirpur-10,Bangla College,3.2,10,90
+Mirpur-10,Shyamoli,5.3,13,93
+Mirpur-10,Asadgate,6.8,17,97
+Mirpur-10,Shukrabad,7.3,18,98
+Mirpur-10,Kollabagan,8,20,100
+Mirpur-10,Sciencelab,9.8,24,104
+Mirpur-10,Shahbag,11,27,107
+Mirpur-10,Pressclub,12.6,31,111
+Mirpur-10,Shapla Chottor,15,37,117
+Mirpur-10,Komlapur,16,39,119
+Mirpur-10,Basabo,18.8,46,126
+Mirpur-10,Khilgaon Railgate,21.2,52,132
+Mirpur-10,Khilgaon Taltala,23.6,58,138
+Mirpur-1,Bangla College,1.7,10,90
+Mirpur-1,Shyamoli,3.8,10,90
+Mirpur-1,Asadgate,5.3,13,93
+Mirpur-1,Shukrabad,5.8,14,94
+Mirpur-1,Kollabagan,6.5,16,96
+Mirpur-1,Sciencelab,8.3,20,100
+Mirpur-1,Shahbag,9.5,23,103
+Mirpur-1,Pressclub,11.1,27,107
+Mirpur-1,Shapla Chottor,13.5,33,113
+Mirpur-1,Komlapur,14.5,36,116
+Mirpur-1,Basabo,17.3,42,122
+Mirpur-1,Khilgaon Railgate,19.7,48,128
+Mirpur-1,Khilgaon Taltala,22.1,54,134
+Bangla College,Shyamoli,2.1,10,90
+Bangla College,Asadgate,3.6,10,90
+Bangla College,Shukrabad,4.1,10,90
+Bangla College,Kollabagan,4.8,12,92
+Bangla College,Sciencelab,6.6,16,96
+Bangla College,Shahbag,7.8,19,99
+Bangla College,Pressclub,9.4,23,103
+Bangla College,Shapla Chottor,11.8,29,109
+Bangla College,Komlapur,12.8,31,111
+Bangla College,Basabo,15.6,38,118
+Bangla College,Khilgaon Railgate,18,44,124
+Bangla College,Khilgaon Taltala,20.4,50,130
+Shyamoli,Asadgate,1.5,10,90
+Shyamoli,Shukrabad,2,10,90
+Shyamoli,Kollabagan,2.7,10,90
+Shyamoli,Sciencelab,4.5,11,91
+Shyamoli,Shahbag,5.7,14,94
+Shyamoli,Pressclub,7.3,18,98
+Shyamoli,Shapla Chottor,9.7,24,104
+Shyamoli,Komlapur,10.7,26,106
+Shyamoli,Basabo,13.5,33,113
+Shyamoli,Khilgaon Railgate,15.9,39,119
+Shyamoli,Khilgaon Taltala,18.3,45,125
+Asadgate,Shukrabad,0.5,10,90
+Asadgate,Kollabagan,1.2,10,90
+Asadgate,Sciencelab,3,10,90
+Asadgate,Shahbag,4.2,10,90
+Asadgate,Pressclub,5.8,13,93
+Asadgate,Shapla Chottor,8.2,19,99
+Asadgate,Komlapur,9.2,21,101
+Asadgate,Basabo,12,28,108
+Asadgate,Khilgaon Railgate,14.4,34,114
+Asadgate,Khilgaon Taltala,16.8,40,120
+Shukrabad,Kollabagan,0.7,10,90
+Shukrabad,Sciencelab,2.5,10,90
+Shukrabad,Shahbag,3.7,10,90
+Shukrabad,Pressclub,5.3,12,92
+Shukrabad,Shapla Chottor,7.7,17,97
+Shukrabad,Komlapur,8.7,20,100
+Shukrabad,Basabo,11.5,26,106
+Shukrabad,Khilgaon Railgate,13.9,32,112
+Shukrabad,Khilgaon Taltala,16.3,38,118
+Kollabagan,Sciencelab,1.8,10,90
+Kollabagan,Shahbag,3,10,90
+Kollabagan,Pressclub,4.6,10,90
+Kollabagan,Shapla Chottor,7,13,93
+Kollabagan,Komlapur,8,15,95
+Kollabagan,Basabo,10.8,22,102
+Kollabagan,Khilgaon Railgate,13.2,28,108
+Kollabagan,Khilgaon Taltala,15.6,34,114
+Sciencelab,Shahbag,1.2,10,90
+Sciencelab,Pressclub,2.8,10,90
+Sciencelab,Shapla Chottor,5.2,10,90
+Sciencelab,Komlapur,6.2,12,92
+Sciencelab,Basabo,9,19,99
+Sciencelab,Khilgaon Railgate,11.4,25,105
+Sciencelab,Khilgaon Taltala,13.8,31,111
+Shahbag,Pressclub,1.6,10,90
+Shahbag,Shapla Chottor,4,10,90
+Shahbag,Komlapur,5,10,90
+Shahbag,Basabo,7.8,15,95
+Shahbag,Khilgaon Railgate,10.2,21,101
+Shahbag,Khilgaon Taltala,12.6,27,107
+Pressclub,Shapla Chottor,2.4,10,90
+Pressclub,Komlapur,3.4,10,90
+Pressclub,Basabo,6.2,15,95
+Pressclub,Khilgaon Railgate,8.6,21,101
+Pressclub,Khilgaon Taltala,11,27,107
+Shapla Chottor,Komlapur,1,10,90
+Shapla Chottor,Basabo,3.8,10,90
+Shapla Chottor,Khilgaon Railgate,6.2,15,95
+Shapla Chottor,Khilgaon Taltala,8.6,21,101
+Komlapur,Basabo,2.8,10,90
+Komlapur,Khilgaon Railgate,5.2,13,93
+Komlapur,Khilgaon Taltala,7.6,19,99
+Basabo,Khilgaon Railgate,2.4,10,90
+Basabo,Khilgaon Taltala,4.8,12,92
+Khilgaon Railgate,Khilgaon Taltala,2.4,10,90
+,,,,
+Route A-131: Mirpur Chiriyakhana to Sadarghat,,,,
+,,,,
+Chiriyakhana,Mirpur-1,1.8,10,90
+Chiriyakhana,Darussalam,3.8,10,90
+Chiriyakhana,Shyamoli,5.4,13,93
+Chiriyakhana,Asadgate,7.2,18,98
+Chiriyakhana,Farmgate,9,22,102
+Chiriyakhana,Pressclub,12.6,31,111
+Chiriyakhana,Gulistan,13.7,34,114
+Chiriyakhana,Victoria Park,16,39,119
+Mirpur-1,Darussalam,2,10,90
+Mirpur-1,Shyamoli,3.6,10,90
+Mirpur-1,Asadgate,5.4,13,93
+Mirpur-1,Farmgate,7.2,18,98
+Mirpur-1,Pressclub,10.8,26,106
+Mirpur-1,Gulistan,11.9,29,109
+Mirpur-1,Victoria Park,14.2,35,115
+Darussalam,Shyamoli,1.6,10,90
+Darussalam,Asadgate,3.4,10,90
+Darussalam,Farmgate,5.2,13,93
+Darussalam,Pressclub,8.8,22,102
+Darussalam,Gulistan,9.9,24,104
+Darussalam,Victoria Park,12.2,30,110
+Shyamoli,Asadgate,1.8,10,90
+Shyamoli,Farmgate,3.6,10,90
+Shyamoli,Pressclub,7.2,18,98
+Shyamoli,Gulistan,8.3,20,100
+Shyamoli,Victoria Park,10.6,26,106
+Asadgate,Farmgate,1.8,10,90
+Asadgate,Pressclub,5.4,13,93
+Asadgate,Gulistan,6.5,16,96
+Asadgate,Victoria Park,8.8,22,102
+Farmgate,Pressclub,3.6,10,90
+Farmgate,Gulistan,4.7,12,92
+Farmgate,Victoria Park,7,17,97
+Pressclub,Gulistan,1.1,10,90
+Pressclub,Victoria Park,3.4,10,90
+Gulistan,Victoria Park,2.3,10,90
+,,,,
+Route A-132: Bypile to Keraniganj (Notun jailkhana),,,,
+,,,,
+Bypile,Kamarpara,15.5,38,118
+Bypile,Abdullahpur,17.7,43,123
+Bypile,Azampur,18.4,45,125
+Bypile,Airport,20.7,51,131
+Bypile,Khilkhet,23.5,58,138
+Bypile,Bishworoad,24.4,60,140
+Bypile,Staffroad,26.4,65,145
+Bypile,Kakoli,28.4,70,150
+Bypile,Mohakhali,30.2,74,154
+Bypile,Farmgate,33.1,81,161
+Bypile,Shahbag,35.5,87,167
+Bypile,Pressclub,37.3,91,171
+Bypile,Fulbaria,38.8,95,175
+Bypile,Babu Bazar Bridge,40.2,98,178
+Bypile,Keraniganj (Notun jailkhana),47.5,116,196
+Kamarpara,Abdullahpur,2.2,10,90
+Kamarpara,Azampur,2.9,10,90
+Kamarpara,Airport,5.2,13,93
+Kamarpara,Khilkhet,8,20,100
+Kamarpara,Bishworoad,8.9,22,102
+Kamarpara,Staffroad,10.9,27,107
+Kamarpara,Kakoli,12.9,32,112
+Kamarpara,Mohakhali,14.7,36,116
+Kamarpara,Farmgate,17.6,43,123
+Kamarpara,Shahbag,20,49,129
+Kamarpara,Pressclub,21.8,53,133
+Kamarpara,Fulbaria,23.3,57,137
+Kamarpara,Babu Bazar Bridge,24.7,61,141
+Kamarpara,Keraniganj (Notun jailkhana),32,78,158
+Abdullahpur,Azampur,0.7,10,90
+Abdullahpur,Airport,3,10,90
+Abdullahpur,Khilkhet,5.8,14,94
+Abdullahpur,Bishworoad,6.7,16,96
+Abdullahpur,Staffroad,8.7,21,101
+Abdullahpur,Kakoli,10.7,26,106
+Abdullahpur,Mohakhali,12.5,31,111
+Abdullahpur,Farmgate,15.4,38,118
+Abdullahpur,Shahbag,17.8,44,124
+Abdullahpur,Pressclub,19.6,48,128
+Abdullahpur,Fulbaria,21.1,52,132
+Abdullahpur,Babu Bazar Bridge,22.5,55,135
+Abdullahpur,Keraniganj (Notun jailkhana),29.8,73,153
+Azampur,Airport,2.3,10,90
+Azampur,Khilkhet,5.1,12,92
+Azampur,Bishworoad,6,15,95
+Azampur,Staffroad,8,20,100
+Azampur,Kakoli,10,25,105
+Azampur,Mohakhali,11.8,29,109
+Azampur,Farmgate,14.7,36,116
+Azampur,Shahbag,17.1,42,122
+Azampur,Pressclub,18.9,46,126
+Azampur,Fulbaria,20.4,50,130
+Azampur,Babu Bazar Bridge,21.8,53,133
+Azampur,Keraniganj (Notun jailkhana),29.1,71,151
+Airport,Khilkhet,2.8,10,90
+Airport,Bishworoad,3.7,10,90
+Airport,Staffroad,5.7,14,94
+Airport,Kakoli,7.7,19,99
+Airport,Mohakhali,9.5,23,103
+Airport,Farmgate,12.4,30,110
+Airport,Shahbag,14.8,36,116
+Airport,Pressclub,16.6,41,121
+Airport,Fulbaria,18.1,44,124
+Airport,Babu Bazar Bridge,19.5,48,128
+Airport,Keraniganj (Notun jailkhana),26.8,66,146
+Khilkhet,Bishworoad,0.9,10,90
+Khilkhet,Staffroad,2.9,10,90
+Khilkhet,Kakoli,4.9,12,92
+Khilkhet,Mohakhali,6.7,16,96
+Khilkhet,Farmgate,9.6,24,104
+Khilkhet,Shahbag,12,29,109
+Khilkhet,Pressclub,13.8,34,114
+Khilkhet,Fulbaria,15.3,37,117
+Khilkhet,Babu Bazar Bridge,16.7,41,121
+Khilkhet,Keraniganj (Notun jailkhana),24,59,139
+Bishworoad,Staffroad,2,10,90
+Bishworoad,Kakoli,4,10,90
+Bishworoad,Mohakhali,5.8,14,94
+Bishworoad,Farmgate,8.7,21,101
+Bishworoad,Shahbag,11.1,27,107
+Bishworoad,Pressclub,12.9,32,112
+Bishworoad,Fulbaria,14.4,35,115
+Bishworoad,Babu Bazar Bridge,15.8,39,119
+Bishworoad,Keraniganj (Notun jailkhana),23.1,57,137
+Staffroad,Kakoli,2,10,90
+Staffroad,Mohakhali,3.8,10,90
+Staffroad,Farmgate,6.7,16,96
+Staffroad,Shahbag,9.1,22,102
+Staffroad,Pressclub,10.9,27,107
+Staffroad,Fulbaria,12.4,30,110
+Staffroad,Babu Bazar Bridge,13.8,34,114
+Staffroad,Keraniganj (Notun jailkhana),21.1,52,132
+Kakoli,Mohakhali,1.8,10,90
+Kakoli,Farmgate,4.7,12,92
+Kakoli,Shahbag,7.1,17,97
+Kakoli,Pressclub,8.9,22,102
+Kakoli,Fulbaria,10.4,25,105
+Kakoli,Babu Bazar Bridge,11.8,29,109
+Kakoli,Keraniganj (Notun jailkhana),19.1,47,127
+Mohakhali,Farmgate,2.9,10,90
+Mohakhali,Shahbag,5.3,13,93
+Mohakhali,Pressclub,7.1,17,97
+Mohakhali,Fulbaria,8.6,21,101
+Mohakhali,Babu Bazar Bridge,10,25,105
+Mohakhali,Keraniganj (Notun jailkhana),17.3,42,122
+Farmgate,Shahbag,2.4,10,90
+Farmgate,Pressclub,4.2,10,90
+Farmgate,Fulbaria,5.7,10,90
+Farmgate,Babu Bazar Bridge,7.1,10,90
+Farmgate,Keraniganj (Notun jailkhana),14.4,35,115
+Shahbag,Pressclub,1.8,10,90
+Shahbag,Fulbaria,3.3,10,90
+Shahbag,Babu Bazar Bridge,4.7,10,90
+Shahbag,Keraniganj (Notun jailkhana),12,29,109
+Pressclub,Fulbaria,1.5,10,90
+Pressclub,Babu Bazar Bridge,2.9,10,90
+Pressclub,Keraniganj (Notun jailkhana),10.2,25,105
+Fulbaria,Babu Bazar Bridge,1.4,10,90
+Fulbaria,Keraniganj (Notun jailkhana),8.7,21,101
+Babu Bazar Bridge,Keraniganj (Notun jailkhana),7.3,18,98
+,,,,
+Route A-137: Balughat to Sayedabad,,,,
+,,,,
+Sayedabad,Bangladesh Bank,2.3,10,90
+Sayedabad,UBL,3.4,10,90
+Sayedabad,Pressclub,4,10,90
+Sayedabad,Shahbag,5.2,13,93
+Sayedabad,Farmgate,7.5,18,98
+Sayedabad,Balughat,14.6,36,116
+Bangladesh Bank,UBL,1.1,10,90
+Bangladesh Bank,Pressclub,1.7,10,90
+Bangladesh Bank,Shahbag,2.9,10,90
+Bangladesh Bank,Farmgate,5.2,13,93
+Bangladesh Bank,Balughat,12.3,30,110
+UBL,Pressclub,0.6,10,90
+UBL,Shahbag,1.8,10,90
+UBL,Farmgate,4.1,10,90
+UBL,Balughat,11.2,27,107
+Pressclub,Shahbag,1.2,10,90
+Pressclub,Farmgate,3.5,10,90
+Pressclub,Balughat,10.6,26,106
+Shahbag,Farmgate,2.3,10,90
+Shahbag,Balughat,9.4,23,103
+Farmgate,Balughat,7.1,17,97
+,,,,
+Route A-138: Uttara (Raniganj) to Sadarghat,,,,
+,,,,
+Uttara (Raniganj),Notun Bazar,11.8,29,109
+Uttara (Raniganj),Rampura TV Center,15.2,37,117
+Uttara (Raniganj),Malibag,18.5,45,125
+Uttara (Raniganj),Kakrail,19.3,47,127
+Uttara (Raniganj),Bangabandhu Avenue,21,51,131
+Uttara (Raniganj),Victoria Park,23.3,57,137
+Notun Bazar,Rampura TV Center,3.4,10,90
+Notun Bazar,Malibag,6.7,16,96
+Notun Bazar,Kakrail,7.5,18,98
+Notun Bazar,Bangabandhu Avenue,9.2,23,103
+Notun Bazar,Victoria Park,11.5,28,108
+Rampura TV Center,Malibag,3.3,10,90
+Rampura TV Center,Kakrail,4.1,10,90
+Rampura TV Center,Bangabandhu Avenue,5.8,14,94
+Rampura TV Center,Victoria Park,8.1,20,100
+Malibag,Kakrail,0.8,10,90
+Malibag,Bangabandhu Avenue,2.5,10,90
+Malibag,Victoria Park,4.8,12,92
+Kakrail,Bangabandhu Avenue,1.7,10,90
+Kakrail,Victoria Park,4,10,90
+Bangabandhu Avenue,Victoria Park,2.3,10,90
+,,,,
+Route A-141: Banashree to Mohammadpur Shia Mosque,,,,
+,,,,
+Banashree,Rampura,2.5,10,90
+Banashree,Mohakhali,10.2,25,105
+Banashree,Agargaon,14.1,35,115
+Banashree,Shyamoli Ring Road,16.7,41,121
+Banashree,Mohammadpur Shia Mosque,18.2,45,125
+Rampura,Mohakhali,7.7,19,99
+Rampura,Agargaon,11.6,28,108
+Rampura,Shyamoli Ring Road,14.2,35,115
+Rampura,Mohammadpur Shia Mosque,15.7,38,118
+Mohakhali,Agargaon,3.9,10,90
+Mohakhali,Shyamoli Ring Road,6.5,16,96
+Mohakhali,Mohammadpur Shia Mosque,8,20,100
+Agargaon,Shyamoli Ring Road,2.6,10,90
+Agargaon,Mohammadpur Shia Mosque,4.1,10,90
+Shyamoli Ring Road,Mohammadpur Shia Mosque,1.5,10,90
+,,,,
+Route A-142: Pirjangi Mazar to Notun Bazar,,,,
+,,,,
+Pirjangi Mazar,Komlapur Station,0.5,10,90
+Pirjangi Mazar,Bangladesh Bank,1.5,10,90
+Pirjangi Mazar,Stadium,2.8,10,90
+Pirjangi Mazar,Polton,3.5,10,90
+Pirjangi Mazar,Kakrail,5,12,92
+Pirjangi Mazar,Malibag,5.9,14,94
+Pirjangi Mazar,Mogbazar,7.2,18,98
+Pirjangi Mazar,Bangla Motor,8.2,20,100
+Pirjangi Mazar,Farmgate,9.7,24,104
+Pirjangi Mazar,Mohakhali,12.6,31,111
+Pirjangi Mazar,Gulshan-1,14.5,36,116
+Pirjangi Mazar,Gulshan-2,16.1,39,119
+Pirjangi Mazar,Notun Bazar,16.7,41,121
+Komlapur Station,Bangladesh Bank,1,10,90
+Komlapur Station,Stadium,2.3,10,90
+Komlapur Station,Polton,3,10,90
+Komlapur Station,Kakrail,4.5,11,91
+Komlapur Station,Malibag,5.4,13,93
+Komlapur Station,Mogbazar,6.7,16,96
+Komlapur Station,Bangla Motor,7.7,19,99
+Komlapur Station,Farmgate,9.2,23,103
+Komlapur Station,Mohakhali,12.1,30,110
+Komlapur Station,Gulshan-1,14,34,114
+Komlapur Station,Gulshan-2,15.6,38,118
+Komlapur Station,Notun Bazar,16.2,40,120
+Bangladesh Bank,Stadium,1.3,10,90
+Bangladesh Bank,Polton,2,10,90
+Bangladesh Bank,Kakrail,3.5,10,90
+Bangladesh Bank,Malibag,4.4,11,91
+Bangladesh Bank,Mogbazar,5.7,14,94
+Bangladesh Bank,Bangla Motor,6.7,16,96
+Bangladesh Bank,Farmgate,8.2,20,100
+Bangladesh Bank,Mohakhali,11.1,27,107
+Bangladesh Bank,Gulshan-1,13,32,112
+Bangladesh Bank,Gulshan-2,14.6,36,116
+Bangladesh Bank,Notun Bazar,15.2,37,117
+Stadium,Polton,0.7,10,90
+Stadium,Kakrail,2.2,10,90
+Stadium,Malibag,3.1,10,90
+Stadium,Mogbazar,4.4,11,91
+Stadium,Bangla Motor,5.4,12,92
+Stadium,Farmgate,6.9,17,97
+Stadium,Mohakhali,9.8,24,104
+Stadium,Gulshan-1,11.7,29,109
+Stadium,Gulshan-2,13.3,33,113
+Stadium,Notun Bazar,13.9,34,114
+Polton,Kakrail,1.5,10,90
+Polton,Malibag,2.4,10,90
+Polton,Mogbazar,3.7,10,90
+Polton,Bangla Motor,4.7,10,90
+Polton,Farmgate,6.2,12,92
+Polton,Mohakhali,9.1,19,99
+Polton,Gulshan-1,11,23,103
+Polton,Gulshan-2,12.6,27,107
+Polton,Notun Bazar,13.2,29,109
+Kakrail,Malibag,0.9,10,90
+Kakrail,Mogbazar,2.2,10,90
+Kakrail,Bangla Motor,3.2,10,90
+Kakrail,Farmgate,4.7,10,90
+Kakrail,Mohakhali,7.6,16,96
+Kakrail,Gulshan-1,9.5,21,101
+Kakrail,Gulshan-2,11.1,25,105
+Kakrail,Notun Bazar,11.7,26,106
+Malibag,Mogbazar,1.3,10,90
+Malibag,Bangla Motor,2.3,10,90
+Malibag,Farmgate,3.8,10,90
+Malibag,Mohakhali,6.7,13,93
+Malibag,Gulshan-1,8.6,18,98
+Malibag,Gulshan-2,10.2,22,102
+Malibag,Notun Bazar,10.8,23,103
+Mogbazar,Bangla Motor,1,10,90
+Mogbazar,Farmgate,2.5,10,90
+Mogbazar,Mohakhali,5.4,10,90
+Mogbazar,Gulshan-1,7.3,10,90
+Mogbazar,Gulshan-2,8.9,10,90
+Mogbazar,Notun Bazar,9.5,10,90
+Bangla Motor,Farmgate,1.5,10,90
+Bangla Motor,Mohakhali,4.4,11,91
+Bangla Motor,Gulshan-1,6.3,15,95
+Bangla Motor,Gulshan-2,7.9,19,99
+Bangla Motor,Notun Bazar,8.5,21,101
+Farmgate,Mohakhali,2.9,11,91
+Farmgate,Gulshan-1,4.8,15,95
+Farmgate,Gulshan-2,6.4,19,99
+Farmgate,Notun Bazar,7,21,101
+Mohakhali,Gulshan-1,1.9,10,90
+Mohakhali,Gulshan-2,3.5,10,90
+Mohakhali,Notun Bazar,4.1,10,90
+Gulshan-1,Gulshan-2,1.6,10,90
+Gulshan-1,Notun Bazar,2.2,10,90
+Gulshan-2,Notun Bazar,0.6,10,90
+,,,,
+Route A-154: Mirpur-14 to Signboard,,,,
+,,,,
+Chiriyakhana,Mirpur-1,2,10,90
+Chiriyakhana,Technical,4,10,90
+Chiriyakhana,Shyamoli,5.8,14,94
+Chiriyakhana,Asadgate,7.3,18,98
+Chiriyakhana,Kollabagan,8.5,21,101
+Chiriyakhana,Sciencelab,10.3,25,105
+Chiriyakhana,Shahbag,11.5,28,108
+Chiriyakhana,Pressclub,12.6,31,111
+Chiriyakhana,Gulistan,13.7,34,114
+Chiriyakhana,Motijhil (Shapla Chottor),14.7,36,116
+Chiriyakhana,Komlapur,15.7,38,118
+Chiriyakhana,TTpara,16.7,41,121
+Chiriyakhana,Sayedabad,18.7,46,126
+Chiriyakhana,Jatrabari,19.7,48,128
+Chiriyakhana,Shonir Akhra,20.7,51,131
+Chiriyakhana,Signboard,26.5,65,145
+Mirpur-1,Technical,2,10,90
+Mirpur-1,Shyamoli,3.8,10,90
+Mirpur-1,Asadgate,5.3,13,93
+Mirpur-1,Kollabagan,6.5,16,96
+Mirpur-1,Sciencelab,8.3,20,100
+Mirpur-1,Shahbag,9.5,23,103
+Mirpur-1,Pressclub,10.6,26,106
+Mirpur-1,Gulistan,11.7,29,109
+Mirpur-1,Motijhil (Shapla Chottor),12.7,31,111
+Mirpur-1,Komlapur,13.7,34,114
+Mirpur-1,TTpara,14.7,36,116
+Mirpur-1,Sayedabad,16.7,41,121
+Mirpur-1,Jatrabari,17.7,43,123
+Mirpur-1,Shonir Akhra,18.7,46,126
+Mirpur-1,Signboard,24.5,60,140
+Technical,Shyamoli,1.8,10,90
+Technical,Asadgate,3.3,10,90
+Technical,Kollabagan,4.5,11,91
+Technical,Sciencelab,6.3,15,95
+Technical,Shahbag,7.5,18,98
+Technical,Pressclub,8.6,21,101
+Technical,Gulistan,9.7,24,104
+Technical,Motijhil (Shapla Chottor),10.7,26,106
+Technical,Komlapur,11.7,29,109
+Technical,TTpara,12.7,31,111
+Technical,Sayedabad,14.7,36,116
+Technical,Jatrabari,15.7,38,118
+Technical,Shonir Akhra,16.7,41,121
+Technical,Signboard,22.5,55,135
+Shyamoli,Asadgate,1.5,10,90
+Shyamoli,Kollabagan,2.7,10,90
+Shyamoli,Sciencelab,4.5,10,90
+Shyamoli,Shahbag,5.7,10,90
+Shyamoli,Pressclub,6.8,10,90
+Shyamoli,Gulistan,7.9,10,90
+Shyamoli,Motijhil (Shapla Chottor),8.9,11,91
+Shyamoli,Komlapur,9.9,13,93
+Shyamoli,TTpara,10.9,16,96
+Shyamoli,Sayedabad,12.9,20,100
+Shyamoli,Jatrabari,13.9,22,102
+Shyamoli,Shonir Akhra,14.9,25,105
+Shyamoli,Signboard,20.7,47,127
+Asadgate,Kollabagan,1.2,10,90
+Asadgate,Sciencelab,3,10,90
+Asadgate,Shahbag,4.2,10,90
+Asadgate,Pressclub,5.3,10,90
+Asadgate,Gulistan,6.4,10,90
+Asadgate,Motijhil (Shapla Chottor),7.4,10,90
+Asadgate,Komlapur,8.4,13,93
+Asadgate,TTpara,9.4,16,96
+Asadgate,Sayedabad,11.4,21,101
+Asadgate,Jatrabari,12.4,23,103
+Asadgate,Shonir Akhra,13.4,25,105
+Asadgate,Signboard,19.2,40,120
+Kollabagan,Sciencelab,1.8,10,90
+Kollabagan,Shahbag,3,10,90
+Kollabagan,Pressclub,4.1,10,90
+Kollabagan,Gulistan,5.2,10,90
+Kollabagan,Motijhil (Shapla Chottor),6.2,10,90
+Kollabagan,Komlapur,7.2,10,90
+Kollabagan,TTpara,8.2,10,90
+Kollabagan,Sayedabad,10.2,18,98
+Kollabagan,Jatrabari,11.2,20,100
+Kollabagan,Shonir Akhra,12.2,23,103
+Kollabagan,Signboard,18,37,117
+Sciencelab,Shahbag,1.2,10,90
+Sciencelab,Pressclub,2.3,10,90
+Sciencelab,Gulistan,3.4,10,90
+Sciencelab,Motijhil (Shapla Chottor),4.4,10,90
+Sciencelab,Komlapur,5.4,10,90
+Sciencelab,TTpara,6.4,10,90
+Sciencelab,Sayedabad,8.4,15,95
+Sciencelab,Jatrabari,9.4,17,97
+Sciencelab,Shonir Akhra,10.4,20,100
+Sciencelab,Signboard,16.2,34,114
+Shahbag,Pressclub,1.1,10,90
+Shahbag,Gulistan,2.2,10,90
+Shahbag,Motijhil (Shapla Chottor),3.2,10,90
+Shahbag,Komlapur,4.2,10,90
+Shahbag,TTpara,5.2,10,90
+Shahbag,Sayedabad,7.2,12,92
+Shahbag,Jatrabari,8.2,15,95
+Shahbag,Shonir Akhra,9.2,17,97
+Shahbag,Signboard,15,31,111
+Pressclub,Gulistan,1.1,10,90
+Pressclub,Motijhil (Shapla Chottor),2.1,10,90
+Pressclub,Komlapur,3.1,10,90
+Pressclub,TTpara,4.1,10,90
+Pressclub,Sayedabad,6.1,12,92
+Pressclub,Jatrabari,7.1,15,95
+Pressclub,Shonir Akhra,8.1,17,97
+Pressclub,Signboard,13.9,29,109
+Gulistan,Motijhil (Shapla Chottor),1,10,90
+Gulistan,Komlapur,2,10,90
+Gulistan,TTpara,3,10,90
+Gulistan,Sayedabad,5,10,90
+Gulistan,Jatrabari,6,10,90
+Gulistan,Shonir Akhra,7,10,90
+Gulistan,Signboard,12.8,24,104
+Motijhil (Shapla Chottor),Komlapur,1,10,90
+Motijhil (Shapla Chottor),TTpara,2,10,90
+Motijhil (Shapla Chottor),Sayedabad,4,10,90
+Motijhil (Shapla Chottor),Jatrabari,5,10,90
+Motijhil (Shapla Chottor),Shonir Akhra,6,10,90
+Motijhil (Shapla Chottor),Signboard,11.8,19,99
+Komlapur,TTpara,1,10,90
+Komlapur,Sayedabad,3,10,90
+Komlapur,Jatrabari,4,10,90
+Komlapur,Shonir Akhra,5,10,90
+Komlapur,Signboard,10.8,14,94
+TTpara,Sayedabad,2,10,90
+TTpara,Jatrabari,3,10,90
+TTpara,Shonir Akhra,4,10,90
+TTpara,Signboard,9.8,14,94
+Sayedabad,Jatrabari,1,10,90
+Sayedabad,Shonir Akhra,2,10,90
+Sayedabad,Signboard,7.8,14,94
+Jatrabari,Shonir Akhra,1,10,90
+Jatrabari,Signboard,6.8,10,90
+Shonir Akhra,Signboard,5.8,10,90
+,,,,
+Route A-157: Banashree to Mohammadpur,,,,
+,,,,
+Banashree,Mouchak,5.8,14,94
+Banashree,Kakrail,6.7,16,96
+Banashree,Shahbag,8.8,22,102
+Banashree,Sciencelab,10,25,105
+Banashree,Jigatola,11.1,27,107
+Banashree,Mohammadpur (Asad Avenue),14,34,114
+Mouchak,Kakrail,0.9,10,90
+Mouchak,Shahbag,3,10,90
+Mouchak,Sciencelab,4.2,10,90
+Mouchak,Jigatola,5.3,13,93
+Mouchak,Mohammadpur (Asad Avenue),8.2,20,100
+Kakrail,Shahbag,2.1,10,90
+Kakrail,Sciencelab,3.3,10,90
+Kakrail,Jigatola,4.4,11,91
+Kakrail,Mohammadpur (Asad Avenue),7.3,18,98
+Shahbag,Sciencelab,1.2,10,90
+Shahbag,Jigatola,2.3,10,90
+Shahbag,Mohammadpur (Asad Avenue),5.2,13,93
+Sciencelab,Jigatola,1.1,10,90
+Sciencelab,Mohammadpur (Asad Avenue),4,10,90
+Jigatola,Mohammadpur (Asad Avenue),2.9,10,90
+,,,,
+,,,,
+Route A-160: Mohammadpur (Japan Garden City) to Postogola,,,,
+,,,,
+Mohammadpur (Japan Garden City),Shyamoli,2.8,10,90
+Mohammadpur (Japan Garden City),Asadgate,4.8,11,91
+Mohammadpur (Japan Garden City),Sciencelab,7.1,17,97
+Mohammadpur (Japan Garden City),Shahbag,8.6,21,101
+Mohammadpur (Japan Garden City),Kakrail,10.1,25,105
+Mohammadpur (Japan Garden City),Fakirapul,11.3,28,108
+Mohammadpur (Japan Garden City),Bangladesh Bank,12.4,30,110
+Mohammadpur (Japan Garden City),Dayaganj Road,13.9,34,114
+Mohammadpur (Japan Garden City),Postogola,16.2,40,120
+Shyamoli,Asadgate,2,10,90
+Shyamoli,Sciencelab,4.3,10,90
+Shyamoli,Shahbag,5.8,10,90
+Shyamoli,Kakrail,7.3,14,94
+Shyamoli,Fakirapul,8.5,17,97
+Shyamoli,Bangladesh Bank,9.6,20,100
+Shyamoli,Dayaganj Road,11.1,23,103
+Shyamoli,Postogola,13.4,33,113
+Asadgate,Sciencelab,2.3,10,90
+Asadgate,Shahbag,3.8,10,90
+Asadgate,Kakrail,5.3,10,90
+Asadgate,Fakirapul,6.5,10,90
+Asadgate,Bangladesh Bank,7.6,13,93
+Asadgate,Dayaganj Road,9.1,17,97
+Asadgate,Postogola,11.4,29,109
+Sciencelab,Shahbag,1.5,10,90
+Sciencelab,Kakrail,3,10,90
+Sciencelab,Fakirapul,4.2,10,90
+Sciencelab,Bangladesh Bank,5.3,10,90
+Sciencelab,Dayaganj Road,6.8,13,93
+Sciencelab,Postogola,9.1,22,102
+Shahbag,Kakrail,1.5,10,90
+Shahbag,Fakirapul,2.7,10,90
+Shahbag,Bangladesh Bank,3.8,10,90
+Shahbag,Dayaganj Road,5.3,10,90
+Shahbag,Postogola,7.6,19,99
+Kakrail,Fakirapul,1.2,10,90
+Kakrail,Bangladesh Bank,2.3,10,90
+Kakrail,Dayaganj Road,3.8,10,90
+Kakrail,Postogola,6.1,15,95
+Fakirapul,Bangladesh Bank,1.1,10,90
+Fakirapul,Dayaganj Road,2.6,10,90
+Fakirapul,Postogola,4.9,12,92
+Bangladesh Bank,Dayaganj Road,1.5,10,90
+Bangladesh Bank,Postogola,3.8,10,90
+Dayaganj Road,Postogola,2.3,10,90
+,,,,
+Route A-161: Ghatarchar to Dhupkhola,,,,
+,,,,
+Ghatarchar,Mohammadpur,6,15,95
+Ghatarchar,Shonkor,6.9,17,97
+Ghatarchar,Dhanmondi-15,7.7,19,99
+Ghatarchar,Jigatola,8.4,21,101
+Ghatarchar,Dhaka City College,9.2,23,103
+Ghatarchar,Sciencelab,9.6,24,104
+Ghatarchar,Dhaka College,9.8,24,104
+Ghatarchar,New Market,10.2,25,105
+Ghatarchar,Azimpur,10.9,27,107
+Ghatarchar,Nilkhet,11.9,29,109
+Ghatarchar,Dhupkhola,20.5,50,130
+Mohammadpur,Shonkor,0.9,10,90
+Mohammadpur,Dhanmondi-15,1.7,10,90
+Mohammadpur,Jigatola,2.4,10,90
+Mohammadpur,Dhaka City College,3.2,10,90
+Mohammadpur,Sciencelab,3.6,10,90
+Mohammadpur,Dhaka College,3.8,10,90
+Mohammadpur,New Market,4.2,10,90
+Mohammadpur,Azimpur,4.9,12,92
+Mohammadpur,Nilkhet,5.9,14,94
+Mohammadpur,Dhupkhola,14.5,36,116
+Shonkor,Dhanmondi-15,0.8,10,90
+Shonkor,Jigatola,1.5,10,90
+Shonkor,Dhaka City College,2.3,10,90
+Shonkor,Sciencelab,2.7,10,90
+Shonkor,Dhaka College,2.9,10,90
+Shonkor,New Market,3.3,10,90
+Shonkor,Azimpur,4,10,90
+Shonkor,Nilkhet,5,12,92
+Shonkor,Dhupkhola,13.6,33,113
+Dhanmondi-15,Jigatola,0.7,10,90
+Dhanmondi-15,Dhaka City College,1.5,10,90
+Dhanmondi-15,Sciencelab,1.9,10,90
+Dhanmondi-15,Dhaka College,2.1,10,90
+Dhanmondi-15,New Market,2.5,10,90
+Dhanmondi-15,Azimpur,3.2,10,90
+Dhanmondi-15,Nilkhet,4.2,10,90
+Dhanmondi-15,Dhupkhola,12.8,31,111
+Jigatola,Dhaka City College,0.8,10,90
+Jigatola,Sciencelab,1.2,10,90
+Jigatola,Dhaka College,1.4,10,90
+Jigatola,New Market,1.8,10,90
+Jigatola,Azimpur,2.5,10,90
+Jigatola,Nilkhet,3.5,10,90
+Jigatola,Dhupkhola,12.1,30,110
+Dhaka City College,Sciencelab,0.4,10,90
+Dhaka City College,Dhaka College,0.6,10,90
+Dhaka City College,New Market,1,10,90
+Dhaka City College,Azimpur,1.7,10,90
+Dhaka City College,Nilkhet,2.7,10,90
+Dhaka City College,Dhupkhola,11.3,28,108
+Sciencelab,Dhaka College,0.2,10,90
+Sciencelab,New Market,0.6,10,90
+Sciencelab,Azimpur,1.3,10,90
+Sciencelab,Nilkhet,2.3,10,90
+Sciencelab,Dhupkhola,10.9,27,107
+Dhaka College,New Market,0.4,10,90
+Dhaka College,Azimpur,1.1,10,90
+Dhaka College,Nilkhet,2.1,10,90
+Dhaka College,Dhupkhola,10.7,26,106
+New Market,Azimpur,0.7,10,90
+New Market,Nilkhet,1.7,10,90
+New Market,Dhupkhola,10.3,25,105
+Azimpur,Nilkhet,1,10,90
+Azimpur,Dhupkhola,9.6,24,104
+Nilkhet,Dhupkhola,8.6,21,101
+,,,,
+Route A-166: Mohammadpur (Bus Stand) to Uttara House Building,,,,
+,,,,
+Mohammadpur,Town Hall,1.4,10,90
+Mohammadpur,Asadgate,2.4,10,90
+Mohammadpur,Farmgate,3.9,10,90
+Mohammadpur,Mohakhali,7,17,97
+Mohammadpur,Titumir College,7.8,19,99
+Mohammadpur,Gulshan-1,8.8,22,102
+Mohammadpur,Moddho Badda,9.7,24,104
+Mohammadpur,Uttar Badda,10.9,27,107
+Mohammadpur,Notun Bazar,11.1,27,107
+Mohammadpur,Basundhara,13,32,112
+Mohammadpur,Nordda,13.6,33,113
+Mohammadpur,Kuril Bishworoad,14.1,35,115
+Mohammadpur,Khilkhet,14.6,36,116
+Mohammadpur,New Airport,17.2,42,122
+Mohammadpur,Rajlaxmi,18.7,46,126
+Mohammadpur,House Building,20.5,50,130
+Town Hall,Asadgate,1,10,90
+Town Hall,Farmgate,2.5,10,90
+Town Hall,Mohakhali,5.6,14,94
+Town Hall,Titumir College,6.4,16,96
+Town Hall,Gulshan-1,7.4,18,98
+Town Hall,Moddho Badda,8.3,20,100
+Town Hall,Uttar Badda,9.5,23,103
+Town Hall,Notun Bazar,9.7,24,104
+Town Hall,Basundhara,11.6,28,108
+Town Hall,Nordda,12.2,30,110
+Town Hall,Kuril Bishworoad,12.7,31,111
+Town Hall,Khilkhet,13.2,32,112
+Town Hall,New Airport,15.8,39,119
+Town Hall,Rajlaxmi,17.3,42,122
+Town Hall,House Building,19.1,47,127
+Asadgate,Farmgate,1.5,10,90
+Asadgate,Mohakhali,4.6,11,91
+Asadgate,Titumir College,5.4,13,93
+Asadgate,Gulshan-1,6.4,16,96
+Asadgate,Moddho Badda,7.3,18,98
+Asadgate,Uttar Badda,8.5,21,101
+Asadgate,Notun Bazar,8.7,21,101
+Asadgate,Basundhara,10.6,26,106
+Asadgate,Nordda,11.2,27,107
+Asadgate,Kuril Bishworoad,11.7,29,109
+Asadgate,Khilkhet,12.2,30,110
+Asadgate,New Airport,14.8,36,116
+Asadgate,Rajlaxmi,16.3,40,120
+Asadgate,House Building,18.1,44,124
+Farmgate,Mohakhali,3.1,10,90
+Farmgate,Titumir College,3.9,10,90
+Farmgate,Gulshan-1,4.9,12,92
+Farmgate,Moddho Badda,5.8,14,94
+Farmgate,Uttar Badda,7,17,97
+Farmgate,Notun Bazar,7.2,17,97
+Farmgate,Basundhara,9.1,22,102
+Farmgate,Nordda,9.7,24,104
+Farmgate,Kuril Bishworoad,10.2,25,105
+Farmgate,Khilkhet,10.7,26,106
+Farmgate,New Airport,13.3,33,113
+Farmgate,Rajlaxmi,14.8,36,116
+Farmgate,House Building,16.6,41,121
+Mohakhali,Titumir College,0.8,10,90
+Mohakhali,Gulshan-1,1.8,10,90
+Mohakhali,Moddho Badda,2.7,10,90
+Mohakhali,Uttar Badda,3.9,10,90
+Mohakhali,Notun Bazar,4.1,10,90
+Mohakhali,Basundhara,6,15,95
+Mohakhali,Nordda,6.6,16,96
+Mohakhali,Kuril Bishworoad,7.1,17,97
+Mohakhali,Khilkhet,7.6,19,99
+Mohakhali,New Airport,10.2,25,105
+Mohakhali,Rajlaxmi,11.7,29,109
+Mohakhali,House Building,13.5,33,113
+Titumir College,Gulshan-1,1,10,90
+Titumir College,Moddho Badda,1.9,10,90
+Titumir College,Uttar Badda,3.1,10,90
+Titumir College,Notun Bazar,3.3,10,90
+Titumir College,Basundhara,5.2,13,93
+Titumir College,Nordda,5.8,14,94
+Titumir College,Kuril Bishworoad,6.3,15,95
+Titumir College,Khilkhet,6.8,17,97
+Titumir College,New Airport,9.4,23,103
+Titumir College,Rajlaxmi,10.9,27,107
+Titumir College,House Building,12.7,31,111
+Gulshan-1,Moddho Badda,0.9,10,90
+Gulshan-1,Uttar Badda,2.1,10,90
+Gulshan-1,Notun Bazar,2.3,10,90
+Gulshan-1,Basundhara,4.2,10,90
+Gulshan-1,Nordda,4.8,12,92
+Gulshan-1,Kuril Bishworoad,5.3,13,93
+Gulshan-1,Khilkhet,5.8,14,94
+Gulshan-1,New Airport,8.4,21,101
+Gulshan-1,Rajlaxmi,9.9,24,104
+Gulshan-1,House Building,11.7,29,109
+Moddho Badda,Uttar Badda,1.2,10,90
+Moddho Badda,Notun Bazar,1.4,10,90
+Moddho Badda,Basundhara,3.3,10,90
+Moddho Badda,Nordda,3.9,10,90
+Moddho Badda,Kuril Bishworoad,4.4,10,90
+Moddho Badda,Khilkhet,4.9,10,90
+Moddho Badda,New Airport,7.5,18,98
+Moddho Badda,Rajlaxmi,9,22,102
+Moddho Badda,House Building,10.8,26,106
+Uttar Badda,Notun Bazar,0.2,10,90
+Uttar Badda,Basundhara,2.1,10,90
+Uttar Badda,Nordda,2.7,10,90
+Uttar Badda,Kuril Bishworoad,3.2,10,90
+Uttar Badda,Khilkhet,3.7,10,90
+Uttar Badda,New Airport,6.3,15,95
+Uttar Badda,Rajlaxmi,7.8,19,99
+Uttar Badda,House Building,9.6,23,103
+Notun Bazar,Basundhara,1.9,10,90
+Notun Bazar,Nordda,2.5,10,90
+Notun Bazar,Kuril Bishworoad,3,10,90
+Notun Bazar,Khilkhet,3.5,10,90
+Notun Bazar,New Airport,6.1,15,95
+Notun Bazar,Rajlaxmi,7.6,19,99
+Notun Bazar,House Building,9.4,23,103
+Basundhara,Nordda,0.6,10,90
+Basundhara,Kuril Bishworoad,1.1,10,90
+Basundhara,Khilkhet,1.6,10,90
+Basundhara,New Airport,4.2,15,95
+Basundhara,Rajlaxmi,5.7,19,99
+Basundhara,House Building,7.5,23,103
+Nordda,Kuril Bishworoad,0.5,10,90
+Nordda,Khilkhet,1,10,90
+Nordda,New Airport,3.6,15,95
+Nordda,Rajlaxmi,5.1,19,99
+Nordda,House Building,6.9,23,103
+Kuril Bishworoad,Khilkhet,0.5,10,90
+Kuril Bishworoad,New Airport,3.1,15,95
+Kuril Bishworoad,Rajlaxmi,4.6,19,99
+Kuril Bishworoad,House Building,6.4,23,103
+Khilkhet,New Airport,2.6,10,90
+Khilkhet,Rajlaxmi,4.1,10,90
+Khilkhet,House Building,5.9,10,90
+New Airport,Rajlaxmi,1.5,10,90
+New Airport,House Building,3.3,10,90
+Rajlaxmi,House Building,1.8,10,90
+,,,,
+Route A-173: Babu Bazar Bridge to Dhaur Bridge,,,,
+,,,,
+Babu Bazar Bridge,Fulbaria,3,10,90
+Babu Bazar Bridge,Polton,4,10,90
+Babu Bazar Bridge,Rajmoni,5,10,90
+Babu Bazar Bridge,Malibag,6.2,15,95
+Babu Bazar Bridge,Mouchak,6.6,16,96
+Babu Bazar Bridge,Abul Hotel,7.6,19,99
+Babu Bazar Bridge,TV Center,8.6,21,101
+Babu Bazar Bridge,Moddho Badda,10.6,26,106
+Babu Bazar Bridge,Notun Bazar,12.6,31,111
+Babu Bazar Bridge,Kuril Bishworoad,15.1,37,117
+Babu Bazar Bridge,Airport,18.7,46,126
+Babu Bazar Bridge,Azampur,21.2,52,132
+Babu Bazar Bridge,Abdullahpur,22.2,54,134
+Babu Bazar Bridge,Dhaur Bridge,25.2,62,142
+Fulbaria,Polton,1,10,90
+Fulbaria,Rajmoni,2,12,92
+Fulbaria,Malibag,3.2,10,90
+Fulbaria,Mouchak,3.6,10,90
+Fulbaria,Abul Hotel,4.6,10,90
+Fulbaria,TV Center,5.6,11,91
+Fulbaria,Moddho Badda,7.6,19,99
+Fulbaria,Notun Bazar,9.6,24,104
+Fulbaria,Kuril Bishworoad,12.1,30,110
+Fulbaria,Airport,15.7,38,118
+Fulbaria,Azampur,18.2,45,125
+Fulbaria,Abdullahpur,19.2,47,127
+Fulbaria,Dhaur Bridge,22.2,54,134
+Polton,Rajmoni,1,10,90
+Polton,Malibag,2.2,10,90
+Polton,Mouchak,2.6,10,90
+Polton,Abul Hotel,3.6,10,90
+Polton,TV Center,4.6,10,90
+Polton,Moddho Badda,6.6,16,96
+Polton,Notun Bazar,8.6,21,101
+Polton,Kuril Bishworoad,11.1,27,107
+Polton,Airport,14.7,36,116
+Polton,Azampur,17.2,42,122
+Polton,Abdullahpur,18.2,45,125
+Polton,Dhaur Bridge,21.2,52,132
+Rajmoni,Malibag,1.2,10,90
+Rajmoni,Mouchak,1.6,10,90
+Rajmoni,Abul Hotel,2.6,10,90
+Rajmoni,TV Center,3.6,10,90
+Rajmoni,Moddho Badda,5.6,14,94
+Rajmoni,Notun Bazar,7.6,19,99
+Rajmoni,Kuril Bishworoad,10.1,25,105
+Rajmoni,Airport,13.7,34,114
+Rajmoni,Azampur,16.2,40,120
+Rajmoni,Abdullahpur,17.2,42,122
+Rajmoni,Dhaur Bridge,20.2,49,129
+Malibag,Mouchak,0.4,10,90
+Malibag,Abul Hotel,1.4,10,90
+Malibag,TV Center,2.4,10,90
+Malibag,Moddho Badda,4.4,11,91
+Malibag,Notun Bazar,6.4,16,96
+Malibag,Kuril Bishworoad,8.9,22,102
+Malibag,Airport,12.5,31,111
+Malibag,Azampur,15,37,117
+Malibag,Abdullahpur,16,39,119
+Malibag,Dhaur Bridge,19,47,127
+Mouchak,Abul Hotel,1,10,90
+Mouchak,TV Center,2,10,90
+Mouchak,Moddho Badda,4,10,90
+Mouchak,Notun Bazar,6,15,95
+Mouchak,Kuril Bishworoad,8.5,21,101
+Mouchak,Airport,12.1,30,110
+Mouchak,Azampur,14.6,36,116
+Mouchak,Abdullahpur,15.6,38,118
+Mouchak,Dhaur Bridge,18.6,46,126
+Abul Hotel,TV Center,1,10,90
+Abul Hotel,Moddho Badda,3,10,90
+Abul Hotel,Notun Bazar,5,12,92
+Abul Hotel,Kuril Bishworoad,7.5,18,98
+Abul Hotel,Airport,11.1,27,107
+Abul Hotel,Azampur,13.6,33,113
+Abul Hotel,Abdullahpur,14.6,36,116
+Abul Hotel,Dhaur Bridge,17.6,43,123
+TV Center,Moddho Badda,2,10,90
+TV Center,Notun Bazar,4,10,90
+TV Center,Kuril Bishworoad,6.5,10,90
+TV Center,Airport,10.1,20,100
+TV Center,Azampur,12.6,26,106
+TV Center,Abdullahpur,13.6,28,108
+TV Center,Dhaur Bridge,16.6,36,116
+Moddho Badda,Notun Bazar,2,10,90
+Moddho Badda,Kuril Bishworoad,4.5,10,90
+Moddho Badda,Airport,8.1,15,95
+Moddho Badda,Azampur,10.6,21,101
+Moddho Badda,Abdullahpur,11.6,24,104
+Moddho Badda,Dhaur Bridge,14.6,31,111
+Notun Bazar,Kuril Bishworoad,2.5,10,90
+Notun Bazar,Airport,6.1,15,95
+Notun Bazar,Azampur,8.6,21,101
+Notun Bazar,Abdullahpur,9.6,24,104
+Notun Bazar,Dhaur Bridge,12.6,31,111
+Kuril Bishworoad,Airport,3.6,10,90
+Kuril Bishworoad,Azampur,6.1,15,95
+Kuril Bishworoad,Abdullahpur,7.1,17,97
+Kuril Bishworoad,Dhaur Bridge,10.1,25,105
+Airport,Azampur,2.5,10,90
+Airport,Abdullahpur,3.5,10,90
+Airport,Dhaur Bridge,6.5,16,96
+Azampur,Abdullahpur,1,10,90
+Azampur,Dhaur Bridge,4,10,90
+Abdullahpur,Dhaur Bridge,3,10,90
+,,,,
+Route A-181: Savar to Badda Notun Bazar,,,,
+,,,,
+Savar,Hemayetpur,6.7,16,96
+Savar,Gabtoli,14.3,35,115
+Savar,Technical,15.3,37,117
+Savar,Mohakhali,23,56,136
+Savar,Gulshan-1,25.6,63,143
+Savar,Notun Bazar,27.8,68,148
+Hemayetpur,Gabtoli,7.6,19,99
+Hemayetpur,Technical,8.6,21,101
+Hemayetpur,Mohakhali,16.3,40,120
+Hemayetpur,Gulshan-1,18.9,46,126
+Hemayetpur,Notun Bazar,21.1,52,132
+Gabtoli,Technical,1,10,90
+Gabtoli,Mohakhali,8.7,21,101
+Gabtoli,Gulshan-1,11.3,28,108
+Gabtoli,Notun Bazar,13.5,33,113
+Technical,Mohakhali,7.7,19,99
+Technical,Gulshan-1,10.3,25,105
+Technical,Notun Bazar,12.5,31,111
+Mohakhali,Gulshan-1,2.6,10,90
+Mohakhali,Notun Bazar,4.8,12,92
+Gulshan-1,Notun Bazar,2.2,10,90
+,,,,
+Route A-182: Mirpur-14 to Chandra,,,,
+,,,,
+Mirpur-14,Mirpur-10,2.3,10,90
+Mirpur-14,Mirpur-1,4.2,10,90
+Mirpur-14,Priyangan Gate,4.8,12,92
+Mirpur-14,Eastern Housing,9,22,102
+Mirpur-14,Dhaur,17.5,43,123
+Mirpur-14,Jirabo,23,56,136
+Mirpur-14,Fantasy,27.2,67,147
+Mirpur-14,Bypile,29.5,72,152
+Mirpur-14,EPZ,31,76,156
+Mirpur-14,Jirani,36,88,168
+Mirpur-14,Nandanpark,40,98,178
+Mirpur-14,Chandra,42.5,104,184
+Mirpur-10,Mirpur-1,1.9,10,90
+Mirpur-10,Priyangan Gate,2.5,10,90
+Mirpur-10,Eastern Housing,6.7,16,96
+Mirpur-10,Dhaur,15.2,37,117
+Mirpur-10,Jirabo,20.7,51,131
+Mirpur-10,Fantasy,24.9,61,141
+Mirpur-10,Bypile,27.2,67,147
+Mirpur-10,EPZ,28.7,70,150
+Mirpur-10,Jirani,33.7,83,163
+Mirpur-10,Nandanpark,37.7,92,172
+Mirpur-10,Chandra,40.2,98,178
+Mirpur-1,Priyangan Gate,0.6,10,90
+Mirpur-1,Eastern Housing,4.8,12,92
+Mirpur-1,Dhaur,13.3,33,113
+Mirpur-1,Jirabo,18.8,46,126
+Mirpur-1,Fantasy,23,56,136
+Mirpur-1,Bypile,25.3,62,142
+Mirpur-1,EPZ,26.8,66,146
+Mirpur-1,Jirani,31.8,78,158
+Mirpur-1,Nandanpark,35.8,88,168
+Mirpur-1,Chandra,38.3,94,174
+Priyangan Gate,Eastern Housing,4.2,10,90
+Priyangan Gate,Dhaur,12.7,31,111
+Priyangan Gate,Jirabo,18.2,45,125
+Priyangan Gate,Fantasy,22.4,55,135
+Priyangan Gate,Bypile,24.7,61,141
+Priyangan Gate,EPZ,26.2,64,144
+Priyangan Gate,Jirani,31.2,76,156
+Priyangan Gate,Nandanpark,35.2,86,166
+Priyangan Gate,Chandra,37.7,92,172
+Eastern Housing,Dhaur,8.5,21,101
+Eastern Housing,Jirabo,14,34,114
+Eastern Housing,Fantasy,18.2,45,125
+Eastern Housing,Bypile,20.5,50,130
+Eastern Housing,EPZ,22,54,134
+Eastern Housing,Jirani,27,66,146
+Eastern Housing,Nandanpark,31,76,156
+Eastern Housing,Chandra,33.5,82,162
+Dhaur,Jirabo,5.5,13,93
+Dhaur,Fantasy,9.7,24,104
+Dhaur,Bypile,12,29,109
+Dhaur,EPZ,13.5,33,113
+Dhaur,Jirani,18.5,45,125
+Dhaur,Nandanpark,22.5,55,135
+Dhaur,Chandra,25,61,141
+Jirabo,Fantasy,4.2,10,90
+Jirabo,Bypile,6.5,10,90
+Jirabo,EPZ,8,10,90
+Jirabo,Jirani,13,12,92
+Jirabo,Nandanpark,17,22,102
+Jirabo,Chandra,19.5,28,108
+Fantasy,Bypile,2.3,10,90
+Fantasy,EPZ,3.8,10,90
+Fantasy,Jirani,8.8,16,96
+Fantasy,Nandanpark,12.8,26,106
+Fantasy,Chandra,15.3,32,112
+Bypile,EPZ,1.5,10,90
+Bypile,Jirani,6.5,12,92
+Bypile,Nandanpark,10.5,22,102
+Bypile,Chandra,13,28,108
+EPZ,Jirani,5,10,90
+EPZ,Nandanpark,9,10,90
+EPZ,Chandra,11.5,16,96
+Jirani,Nandanpark,4,10,90
+Jirani,Chandra,6.5,12,92
+Nandanpark,Chandra,2.5,10,90
+,,,,
+Route A-190: Savar EPZ to Narayanganj Link Road,,,,
+,,,,
+EPZ,Gabtoli,25.9,63,143
+EPZ,Kalyanpur,28.3,69,149
+EPZ,Collegegate,29.6,73,153
+EPZ,Farmgate,32.4,79,159
+EPZ,Bangladesh Bank,38,93,173
+EPZ,Sayedabad,40,98,178
+EPZ,Link Road,46.2,113,193
+Gabtoli,Kalyanpur,2.4,10,90
+Gabtoli,Collegegate,3.7,10,90
+Gabtoli,Farmgate,6.5,16,96
+Gabtoli,Bangladesh Bank,12.1,30,110
+Gabtoli,Sayedabad,14.1,35,115
+Gabtoli,Link Road,20.3,50,130
+Kalyanpur,Collegegate,1.3,10,90
+Kalyanpur,Farmgate,4.1,10,90
+Kalyanpur,Bangladesh Bank,9.7,24,104
+Kalyanpur,Sayedabad,11.7,29,109
+Kalyanpur,Link Road,17.9,44,124
+Collegegate,Farmgate,2.8,10,90
+Collegegate,Bangladesh Bank,8.4,21,101
+Collegegate,Sayedabad,10.4,25,105
+Collegegate,Link Road,16.6,41,121
+Farmgate,Bangladesh Bank,5.6,14,94
+Farmgate,Sayedabad,7.6,19,99
+Farmgate,Link Road,13.8,34,114
+Bangladesh Bank,Sayedabad,2,10,90
+Bangladesh Bank,Link Road,8.2,20,100
+Sayedabad,Link Road,6.2,15,95
+,,,,
+Route A-192: Savar EPZ to Narayanganj Link Road,,,,
+,,,,
+EPZ,Savar,12.8,31,111
+EPZ,Gabtoli,25.9,63,143
+EPZ,Kalyanpur,28.3,69,149
+EPZ,Collegegate,29.6,73,153
+EPZ,Farmgate,32.4,79,159
+EPZ,Banglamotor,34,83,163
+EPZ,Mogbazar,35,86,166
+EPZ,Malibag,36.3,89,169
+EPZ,Basabo,38.7,95,175
+EPZ,Jonopoth,41.7,102,182
+EPZ,Jatrabari,42.3,104,184
+EPZ,Narayanganj Link Road,47.5,116,196
+Savar,Gabtoli,13.1,32,112
+Savar,Kalyanpur,15.5,38,118
+Savar,Collegegate,16.8,41,121
+Savar,Farmgate,19.6,48,128
+Savar,Banglamotor,21.2,52,132
+Savar,Mogbazar,22.2,54,134
+Savar,Malibag,23.5,58,138
+Savar,Basabo,25.9,63,143
+Savar,Jonopoth,28.9,71,151
+Savar,Jatrabari,29.5,72,152
+Savar,Narayanganj Link Road,34.7,85,165
+Gabtoli,Kalyanpur,2.4,10,90
+Gabtoli,Collegegate,3.7,10,90
+Gabtoli,Farmgate,6.5,16,96
+Gabtoli,Banglamotor,8.1,20,100
+Gabtoli,Mogbazar,9.1,22,102
+Gabtoli,Malibag,10.4,25,105
+Gabtoli,Basabo,12.8,31,111
+Gabtoli,Jonopoth,15.8,39,119
+Gabtoli,Jatrabari,16.4,40,120
+Gabtoli,Narayanganj Link Road,21.6,53,133
+Kalyanpur,Collegegate,1.3,10,90
+Kalyanpur,Farmgate,4.1,10,90
+Kalyanpur,Banglamotor,5.7,14,94
+Kalyanpur,Mogbazar,6.7,16,96
+Kalyanpur,Malibag,8,20,100
+Kalyanpur,Basabo,10.4,25,105
+Kalyanpur,Jonopoth,13.4,33,113
+Kalyanpur,Jatrabari,14,34,114
+Kalyanpur,Narayanganj Link Road,19.2,47,127
+Collegegate,Farmgate,2.8,10,90
+Collegegate,Banglamotor,4.4,10,90
+Collegegate,Mogbazar,5.4,10,90
+Collegegate,Malibag,6.7,10,90
+Collegegate,Basabo,9.1,22,102
+Collegegate,Jonopoth,12.1,30,110
+Collegegate,Jatrabari,12.7,31,111
+Collegegate,Narayanganj Link Road,17.9,44,124
+Farmgate,Banglamotor,1.6,10,90
+Farmgate,Mogbazar,2.6,10,90
+Farmgate,Malibag,3.9,10,90
+Farmgate,Basabo,6.3,15,95
+Farmgate,Jonopoth,9.3,23,103
+Farmgate,Jatrabari,9.9,24,104
+Farmgate,Narayanganj Link Road,15.1,37,117
+Banglamotor,Mogbazar,1,10,90
+Banglamotor,Malibag,2.3,10,90
+Banglamotor,Basabo,4.7,12,92
+Banglamotor,Jonopoth,7.7,19,99
+Banglamotor,Jatrabari,8.3,20,100
+Banglamotor,Narayanganj Link Road,13.5,33,113
+Mogbazar,Malibag,1.3,10,90
+Mogbazar,Basabo,3.7,10,90
+Mogbazar,Jonopoth,6.7,16,96
+Mogbazar,Jatrabari,7.3,18,98
+Mogbazar,Narayanganj Link Road,12.5,31,111
+Malibag,Basabo,2.4,10,90
+Malibag,Jonopoth,5.4,13,93
+Malibag,Jatrabari,6,15,95
+Malibag,Narayanganj Link Road,11.2,27,107
+Basabo,Jonopoth,3,10,90
+Basabo,Jatrabari,3.6,10,90
+Basabo,Narayanganj Link Road,8.8,22,102
+Jonopoth,Jatrabari,0.6,10,90
+Jonopoth,Narayanganj Link Road,5.8,14,94
+Jatrabari,Narayanganj Link Road,5.2,13,93
